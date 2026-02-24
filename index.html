@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛍 Online Shop</h1>
+    </header>
+
+    <!-- Tovar qo‘shish -->
+    <section class="add-product">
+        <h2>Yangi tovar qo‘shish</h2>
+        <div class="form">
+            <input type="text" id="name" placeholder="Tovar nomi">
+            <input type="text" id="price" placeholder="Narxi">
+            <input type="text" id="image" placeholder="Rasm URL">
+            <button onclick="addProduct()">Qo‘shish</button>
+        </div>
+    </section>
+
+    <!-- Tovarlar chiqadigan joy -->
+    <section class="products">
+        <h2>Tovarlar</h2>
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
